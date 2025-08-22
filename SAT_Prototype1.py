@@ -1,5 +1,4 @@
-# Copyright (c) 2025 Quintin Ashley
-# All rights reserved. See LICENSE file for details.
+#See LICENSE file for details.
 
 import matplotlib.pyplot as plt
 import matplotlib.patches as patches
